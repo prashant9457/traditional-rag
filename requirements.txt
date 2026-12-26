@@ -1,0 +1,10 @@
+
+langchain
+langchain-core
+langchain-groq
+langchain-chroma
+langchain-text-splitters
+pypdf
+requests
+python-dotenv
+rich
